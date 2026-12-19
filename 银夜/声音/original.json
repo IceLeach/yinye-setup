@@ -1,0 +1,24 @@
+{
+  "sha": "7936080b41163874f38610f46f438e2c0757f9fd",
+  "model": "openbmb/VoxCPM2",
+  "voxcpm": "2.0.3",
+  "torch": "2.8.0+cu128",
+  "device": "cuda",
+  "hybrid": false,
+  "seed": 613244,
+  "parameters": {
+    "target_text": "(年轻女生的声音，温暖柔和，甜润饱满，中高音，语调舒展自然，像在身边说话，标准普通话，近距离录音，音质清晰)画星空的时候，别急着给每颗星星都加上光晕。只挑最亮的几颗，画面就有了层次。",
+    "cfg_value": 1.9,
+    "inference_timesteps": 16,
+    "max_len": 260,
+    "min_len": 2,
+    "retry_badcase": false
+  },
+  "sample_rate": 48000,
+  "lead_in": "",
+  "audition_text": "画星空的时候，别急着给每颗星星都加上光晕。只挑最亮的几颗，画面就有了层次。",
+  "seconds": 7.68,
+  "peak_amplitude": 0.7282670736312866,
+  "peak_gpu_mib": 4189,
+  "render_seconds": 16.01
+}
